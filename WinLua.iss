@@ -1,5 +1,5 @@
 #define MyAppName "WinLua"
-#define MyAppVersion "5.5"
+#define MyAppVersion "5.4.8"
 #define MyAppPublisher "WinLua Project"
 
 [Setup]
@@ -22,12 +22,12 @@ PrivilegesRequired=admin
 
 [Files]
 ; Embed ZIP into installer temp folder
-Source: "WinLua-package-5.5-x86_64.zip"; DestDir: "{tmp}"; Flags: deleteafterinstall
+Source: "WinLua-package-5.4.8-x86_64.zip"; DestDir: "{tmp}"; Flags: deleteafterinstall
 
 [Run]
 ; Extract ZIP into install directory
 Filename: "powershell.exe"; \
-  Parameters: "-NoProfile -Command Expand-Archive -Path '{tmp}\WinLua-package-5.5-x86_64.zip' -DestinationPath '{app}' -Force"; \
+  Parameters: "-NoProfile -Command Expand-Archive -Path '{tmp}\WinLua-package-5.4.8-x86_64.zip' -DestinationPath '{app}' -Force"; \
   Flags: runhidden
 
 ; Configure LuaRocks after extraction
