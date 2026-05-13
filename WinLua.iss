@@ -36,6 +36,11 @@ Filename: "{app}\luarocks\luarocks.exe"; \
   Flags: runhidden; \
   StatusMsg: "Configuring LuaRocks..."
 
+Filename: "{app}\luarocks\luarocks.exe"; \
+  Parameters: "config variables.LUA_INCDIR "{app}\lua_include""; \
+  Flags: runhidden; \
+  StatusMsg: "Configuring LuaRocks..."
+
 [Registry]
 ; Add Lua + LuaRocks to system PATH
 Root: HKLM; Subkey: "SYSTEM\CurrentControlSet\Control\Session Manager\Environment"; \
