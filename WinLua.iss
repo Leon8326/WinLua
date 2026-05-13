@@ -32,7 +32,7 @@ Filename: "powershell.exe"; \
 
 ; Configure LuaRocks after extraction
 Filename: "{app}\luarocks\luarocks.exe"; \
-  Parameters: "init --lua-dir={app}\lua"; \
+  Parameters: "config variables.LUA "{app}\lua\lua.exe""; \
   Flags: runhidden; \
   StatusMsg: "Configuring LuaRocks..."
 
